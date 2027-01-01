@@ -33,6 +33,8 @@ Non riassumere al posto della trascrizione: salvala intera, è la fonte che la c
 
 Uno strumento per ogni operazione dell'API v1 (stessi argomenti, più `org`), salvo la specifica OpenAPI e il caricamento di un file nel corpo (qui lo fanno `carica_file` e `conferma_file`). Lo staff agisce come Proprietario dell'organizzazione, con tutti i permessi. Gli strumenti segnati ⚠ cancellano o sovrascrivono: prima chiedi conferma all'utente.
 
+`invita` spedisce subito un'email vera alla persona: usalo solo se l'utente chiede espressamente di invitare quell'indirizzo, con quel ruolo, in quella organizzazione. Se manca uno dei tre, chiedi.
+
 - Organizzazione: `organizzazioni`, `chi_sono`, `membri`, `cambia_ruolo`, `togli_membro` ⚠, `inviti`, `invita`, `revoca_invito` ⚠, `crediti`, `movimenti_crediti`.
 - Archivio: `archivio` (filtri `section`, `type`, `parentId`), `cerca` (parole e significato, con l'estratto), `leggi_voce`, `crea_voce` (cartella: `type: "folder"`), `crea_documento` (da Markdown), `crea_mappa`, `crea_trascrizione`, `sposta` (anche per rinominare), `duplica`.
 - Cestino: `cestina` ⚠, `cestino`, `ripristina`, `elimina` ⚠ (per sempre, solo dal cestino).
